@@ -1,0 +1,8 @@
+# Python 3.11. Install the appropriate PyTorch build for your device first.
+torch==2.8.0
+einops==0.8.2
+numpy==2.2.4
+scipy==1.17.1
+scikit-learn==1.9.0
+# The original OpenBMI pipeline used MNE 1.4.2. Tested also with 1.13.2.
+mne>=1.4.2,<=1.13.2
